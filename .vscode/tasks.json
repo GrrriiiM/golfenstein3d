@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build golfenstein3d.exe",
+            "type": "shell",
+            "command": "go",
+            "args": [
+                "build",
+                "-o",
+                "golfenstein3d.exe",
+                "./src/cmd/golfenstein3d"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$go"
+            ]
+        }
+    ]
+}
